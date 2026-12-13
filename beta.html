@@ -32,6 +32,7 @@
       color-scheme: light;
     }
     * { box-sizing: border-box; margin: 0; }
+    figure { margin: 0; }
     ul, ol { list-style: none; padding: 0; }
     body {
       font-family: var(--round); color: var(--ink); -webkit-text-size-adjust: 100%;
@@ -54,16 +55,13 @@
     h1 { font-size: clamp(28px, 8vw, 34px); font-weight: 900; line-height: 1.04; letter-spacing: -.02em; margin-top: var(--s1); text-wrap: balance; text-shadow: 0 2px 0 rgba(0,60,30,.16); }
     .lead { color: #fff; font-size: 16px; font-weight: 800; line-height: 1.45; }
 
-    /* Phones */
-    .phones { position: relative; height: 330px; }
-    .phone { position: absolute; top: var(--s2); width: 44%; max-width: 168px; border-radius: 28px; border: 6px solid #1c2420; background: #1c2420; overflow: hidden; box-shadow: 0 18px 32px rgba(0,50,25,.36); }
-    .phone img { display: block; width: 100%; border-radius: 22px; }
-    .p1 { left: 8%; transform: rotate(-6deg); z-index: 2; }
-    .p2 { right: 8%; transform: rotate(6deg); }
-    .note { position: absolute; z-index: 3; font-size: 13px; font-weight: 900; padding: var(--s1) 12px; border-radius: var(--r-small); box-shadow: 0 6px 16px rgba(0,50,25,.22); }
-    .n1 { left: 0; bottom: var(--s3); background: #fff; }
-    .n2 { right: 0; top: 0; background: var(--sun); color: var(--sunink); }
-
+    /* Phones: side by side in normal flow, captions underneath; nothing overlaps */
+    .phones { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s2); padding-inline: var(--s1); }
+    .shot { display: flex; flex-direction: column; align-items: center; gap: 12px; min-width: 0; }
+    .phone { width: 100%; max-width: 172px; border-radius: 26px; border: 6px solid #1c2420; background: #1c2420; overflow: hidden; box-shadow: 0 14px 28px rgba(0,50,25,.32); }
+    .phone img { display: block; width: 100%; border-radius: 20px; }
+    .shot figcaption { font-size: 13px; font-weight: 900; padding: 6px 12px; border-radius: 99px; background: #fff; color: var(--ink); white-space: nowrap; }
+    .shot:last-child figcaption { background: var(--sun); color: var(--sunink); }
     /* Buttons */
     .cta { display: flex; flex-direction: column; gap: 12px; }
     .btn { display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 60px; padding-inline: var(--s2); border-radius: var(--r-card); text-decoration: none; font-weight: 900; font-size: 18px; }
@@ -116,11 +114,9 @@
   </header>
   <p class="lead">See where your money goes and keep more of it. Every purchase is a card. Tap to sort it.</p>
 
-  <div class="phones" aria-hidden="true">
-    <div class="phone p2"><img src="assets/beta-summary-v2.png" alt=""></div>
-    <div class="phone p1"><img src="assets/beta-sort-v2.png" alt=""></div>
-    <span class="note n1">👆 One tap to sort</span>
-    <span class="note n2">Your month at a glance</span>
+  <div class="phones">
+    <figure class="shot"><div class="phone"><img src="assets/beta-sort-v2.png" alt="Sort screen: an Uber Eats purchase for $34.80 waiting to be sorted"></div><figcaption>👆 Tap to sort</figcaption></figure>
+    <figure class="shot"><div class="phone"><img src="assets/beta-summary-v2.png" alt="Summary screen: spending for the month by category"></div><figcaption>📊 See your month</figcaption></figure>
   </div>
 
   <div class="cta">
