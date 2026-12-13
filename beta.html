@@ -51,6 +51,7 @@
     /* Hero */
     header { display: flex; align-items: center; justify-content: center; gap: var(--s2); color: #fff; }
     .logo { flex: 0 0 64px; width: 64px; height: 64px; border-radius: 17px; border: 3px solid rgba(255,255,255,.8); box-shadow: 0 6px 16px rgba(0,60,30,.28); }
+    .title { flex: 0 0 auto; width: max-content; }
     .badge { display: inline-block; font-size: 11px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; background: var(--sun); color: var(--sunink); padding: 4px 10px; border-radius: 99px; }
     h1 { font-size: clamp(28px, 8vw, 34px); font-weight: 900; line-height: 1.04; letter-spacing: -.02em; margin-top: var(--s1); text-wrap: balance; text-shadow: 0 2px 0 rgba(0,60,30,.16); }
     .lead { color: #fff; font-size: 16px; font-weight: 800; line-height: 1.45; text-align: center; text-wrap: balance; }
@@ -110,7 +111,7 @@
 <main>
   <header>
     <img class="logo" src="assets/icon-512.png" alt="EZ Money app icon">
-    <div><span class="badge">Friends &amp; family beta</span><h1>You're invited to EZ Money</h1></div>
+    <div class="title"><span class="badge">Friends &amp; family beta</span><h1>You're invited<br>to EZ Money</h1></div>
   </header>
   <p class="lead">See where your money goes and keep more of it. Every purchase is a card. Tap to sort it.</p>
 
