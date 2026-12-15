@@ -25,7 +25,7 @@
    Motion layer: floating bubbles in the hero, a live sort demo that feeds a live summary,
    a category ribbon, hover tilt and magnetic buttons. Single light look, by design. */
 :root{
-  --mint:#2BB673; --deep:#1E8C57; --ink:#1F2723; --muted:#5F6964; --line:#E3EAE6; --paper:#F6F8F7; --card:#FFFFFF;
+  --mint:#2BB673; --deep:#157048; --ink:#1F2723; --muted:#5F6964; --line:#E3EAE6; --paper:#F6F8F7; --card:#FFFFFF;
   --sun:#FFC84A; --sunink:#3A2A00; --blue:#1677F2;
   --t-mint:#E2F6EB; --t-peach:#FFE9D6; --t-sky:#E1EEFD; --t-lilac:#ECE6FB; --t-butter:#FFF1C2; --t-pink:#FDE3EA;
   --round: ui-rounded,"SF Pro Rounded","Nunito",system-ui,sans-serif;
@@ -69,9 +69,9 @@ h1 .hl::after{content:"";position:absolute;left:-2%;right:-2%;bottom:.06em;heigh
 .screen{position:relative;height:100%;border-radius:35px;background:#F6F8F7;overflow:hidden;display:flex;flex-direction:column;padding:40px 12px 8px;color:var(--ink);font-family:ui-rounded,"SF Pro Rounded","Nunito",system-ui,sans-serif}
 .island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:84px;height:24px;border-radius:20px;background:#1c2420}
 .st{display:flex;justify-content:space-between;align-items:center}
-.st h4{font-size:21px;font-weight:800;letter-spacing:-.01em}
+.st .h4{font-size:21px;font-weight:800;letter-spacing:-.01em}
 .st .r{display:flex;align-items:center;gap:8px}
-.st .r span{font-size:10px;font-weight:600;color:#8A938E;font-variant-numeric:tabular-nums}
+.st .r span{font-size:10px;font-weight:600;color:#5F6964;font-variant-numeric:tabular-nums}
 .undo{width:26px;height:26px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:12px;color:#B7BFBA;font-weight:900}
 .prog{position:relative;height:4px;border-radius:9px;background:#fff;margin-top:6px}
 .prog i{position:absolute;left:0;top:50%;height:6px;min-width:6px;width:0;transform:translateY(-50%);background:var(--mint);border-radius:9px;transition:width .5s}
@@ -79,22 +79,22 @@ h1 .hl::after{content:"";position:absolute;left:-2%;right:-2%;bottom:.06em;heigh
 .deck{position:relative;flex:0 0 46%;margin-top:10px}
 .tx{position:absolute;inset:0 2px auto;height:92%;background:#fff;border-radius:20px;box-shadow:0 6px 18px rgba(31,39,35,.08);padding:12px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .55s cubic-bezier(.2,.8,.2,1),opacity .55s}
 .tx .av{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:13px}
-.tx .m{font-weight:700;font-size:13px;margin-top:7px}.tx .d{font-size:9.5px;color:#8A938E;font-weight:600}
+.tx .m{font-weight:700;font-size:13px;margin-top:7px}.tx .d{font-size:9.5px;color:#5F6964;font-weight:600}
 .tx .amt{font-size:28px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1}
-.tx .hint{font-size:9.5px;color:#8A938E;font-weight:600;margin-top:5px}
+.tx .hint{font-size:9.5px;color:#5F6964;font-weight:600;margin-top:5px}
 .picks{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:auto}
 .pk{border-radius:13px;padding:0 8px;height:38px;font-size:10.5px;font-weight:700;display:flex;align-items:center;gap:6px;border:2px solid transparent;transition:transform .15s,border-color .15s;white-space:nowrap;overflow:hidden}
 .pk .em{font-size:15px}
 .pk.sug{border-color:var(--mint)}
 .pk.on{transform:scale(.93);filter:brightness(.97)}
-.tools{display:flex;gap:4px;margin-top:6px;font-size:8.5px;font-weight:600;color:#8A938E}
+.tools{display:flex;gap:4px;margin-top:6px;font-size:8.5px;font-weight:600;color:#5F6964}
 .tools span{background:#fff;border-radius:99px;padding:4px 7px}
 .tools .sp{flex:1;background:none;padding:0}
 .tabs{display:grid;grid-template-columns:repeat(4,1fr);margin-top:8px;background:rgba(255,255,255,.85);border:1px solid #E6EBE8;border-radius:22px;padding:4px;text-align:center;font-size:7.5px;font-weight:700}
 .tabs div{position:relative;padding:4px 0;border-radius:18px;display:flex;flex-direction:column;align-items:center;gap:1px}
 .tabs .ic{display:block;height:14px;color:#1F2723}
-.tabs .on .ic{color:var(--mint)}
-.tabs .on{background:#ECEFED;color:var(--mint)}
+.tabs .on .ic{color:#157048}
+.tabs .on{background:#ECEFED;color:#157048}
 .tabs .badge{position:absolute;top:0;left:calc(50% + 2px);background:#E5483B;color:#fff;font-size:7px;font-weight:800;min-width:13px;height:13px;border-radius:7px;display:grid;place-items:center;padding:0 3px}
 .plus{position:absolute;z-index:6;font-weight:900;font-size:15px;color:#D9483B;background:#fff;border-radius:99px;padding:3px 9px;box-shadow:0 6px 14px rgba(0,50,25,.2);pointer-events:none;animation:plus 1s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes plus{0%{transform:translate(-50%,0) scale(.6);opacity:0}20%{transform:translate(-50%,-10px) scale(1.1);opacity:1}100%{transform:translate(-50%,-60px) scale(1);opacity:0}}
@@ -133,8 +133,8 @@ section{padding-block:var(--s6) 0}
 .eyebrow{font-size:13px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--deep)}
 h2{font-size:clamp(32px,5vw,54px);font-weight:900;line-height:1.02;letter-spacing:-.025em;margin-top:var(--s1);text-wrap:balance}
 .sub{color:var(--muted);font-size:18px;font-weight:800;line-height:1.5;margin-top:12px;max-width:36em}
-.reveal{transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .8s}
-.reveal.pre{transform:translateY(24px);opacity:.25}
+.reveal{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.pre{transform:translateY(24px)}
 
 /* Live summary */
 .live{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);align-items:center;margin-top:var(--s4)}
@@ -211,7 +211,7 @@ footer{color:var(--muted);font-weight:800;font-size:14px;padding-block:0 max(var
         <div class="phone" aria-label="Animated demo of sorting purchases in EZ Money">
           <div class="screen">
             <span class="island"></span>
-            <div class="st"><h4>To sort</h4><div class="r"><span id="count">1 of 6</span><b class="undo"><svg width="12" height="12" viewBox="0 0 16 16"><path d="M6 3 2.5 6.5 6 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 6.5h6.5a4 4 0 0 1 0 8H7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></b></div></div>
+            <div class="st"><p class="h4">To sort</p><div class="r"><span id="count">1 of 6</span><b class="undo"><svg width="12" height="12" viewBox="0 0 16 16"><path d="M6 3 2.5 6.5 6 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 6.5h6.5a4 4 0 0 1 0 8H7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></b></div></div>
             <div class="prog"><i id="prog"></i></div>
             <span class="free" id="free">44 free sorts left</span>
             <div class="deck" id="deck"></div>
